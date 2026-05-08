@@ -1,0 +1,58 @@
+/* Services.css */
+.services-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.service-detail-card {
+  background: var(--dark-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: var(--transition);
+}
+.service-detail-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(201, 168, 76, 0.08);
+}
+
+.sdc-header { display: flex; gap: 1rem; align-items: center; }
+.sdc-emoji { font-size: 2rem; flex-shrink: 0; }
+.sdc-title { font-family: 'Cairo', sans-serif; font-size: 1rem; font-weight: 700; margin-bottom: 0.2rem; }
+.sdc-meta { display: flex; gap: 0.4rem; align-items: center; font-size: 0.8rem; }
+.sdc-fee { font-weight: 700; }
+.sdc-dot { color: var(--text-muted); }
+.sdc-days { color: var(--text-muted); }
+.sdc-desc { font-size: 0.875rem; color: var(--text-muted); line-height: 1.7; flex: 1; }
+
+.sdc-includes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.sdc-includes li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.7);
+}
+
+.sdc-btn {
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  align-self: flex-start;
+  width: auto;
+}
+
+@media (max-width: 900px) { .services-detail-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { 
+  .services-detail-grid { grid-template-columns: 1fr; } 
+  .sdc-btn { align-self: stretch; justify-content: center; }
+}
